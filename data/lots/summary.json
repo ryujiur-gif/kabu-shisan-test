@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-02",
   "lot": 100,
   "scenarios": [
     {
@@ -17,7 +17,7 @@
       "n_short": 9,
       "holdings": [],
       "last_day_chg": 0.0,
-      "asof": "2026-12-01"
+      "asof": "2026-12-02"
     },
     {
       "name": "300万円",
@@ -39,8 +39,8 @@
           "shares": 100
         }
       ],
-      "last_day_chg": 0.09,
-      "asof": "2026-12-01"
+      "last_day_chg": 0.0,
+      "asof": "2026-12-02"
     },
     {
       "name": "500万円",
@@ -62,8 +62,8 @@
           "shares": 200
         }
       ],
-      "last_day_chg": 0.1,
-      "asof": "2026-12-01"
+      "last_day_chg": 0.0,
+      "asof": "2026-12-02"
     },
     {
       "name": "1,000万円",
@@ -90,11 +90,11 @@
           "shares": 400
         }
       ],
-      "last_day_chg": 0.13,
-      "asof": "2026-12-01"
+      "last_day_chg": 0.0,
+      "asof": "2026-12-02"
     }
   ],
-  "main_ret": -2.67,
-  "bench_ret": 4.13,
-  "main_asof": "2026-12-01"
+  "main_ret": -2.71,
+  "bench_ret": 4.61,
+  "main_asof": "2026-12-02"
 }
