@@ -4,8 +4,8 @@
     {
       "label": "日経225先物（CME・円建て）",
       "ticker": "NIY=F",
-      "close": 61000.0,
-      "chg": -0.31,
+      "close": 61110.0,
+      "chg": -0.13,
       "date": "2026-12-02"
     },
     {
@@ -18,72 +18,72 @@
     {
       "label": "NYダウ",
       "ticker": "^DJI",
-      "close": 51324.68,
-      "chg": 0.76,
+      "close": 51317.93,
+      "chg": 0.75,
       "date": "2026-12-02"
     },
     {
       "label": "S&P500",
       "ticker": "^GSPC",
-      "close": 7407.72,
-      "chg": 0.05,
+      "close": 7405.5,
+      "chg": 0.02,
       "date": "2026-12-02"
     },
     {
       "label": "ナスダック総合",
       "ticker": "^IXIC",
-      "close": 24667.76,
-      "chg": -0.53,
+      "close": 24663.47,
+      "chg": -0.55,
       "date": "2026-12-02"
     },
     {
       "label": "フィラデルフィア半導体指数",
       "ticker": "^SOX",
-      "close": 9662.54,
-      "chg": -2.23,
+      "close": 9646.49,
+      "chg": -2.4,
       "date": "2026-12-02"
     },
     {
       "label": "VIX（恐怖指数）",
       "ticker": "^VIX",
-      "close": 18.83,
-      "chg": -2.23,
+      "close": 18.84,
+      "chg": -2.18,
       "date": "2026-12-02"
     },
     {
       "label": "ドル円",
       "ticker": "JPY=X",
-      "close": 160.95,
-      "chg": 0.84,
+      "close": 160.94,
+      "chg": 0.83,
       "date": "2026-12-02"
     },
     {
       "label": "米10年国債利回り",
       "ticker": "^TNX",
       "close": 5.07,
-      "chg": 0.28,
+      "chg": 0.36,
       "date": "2026-12-02"
     },
     {
       "label": "WTI原油",
       "ticker": "CL=F",
-      "close": 86.71,
-      "chg": 0.35,
+      "close": 86.65,
+      "chg": 0.28,
       "date": "2026-12-02"
     },
     {
       "label": "金",
       "ticker": "GC=F",
-      "close": 3667.4,
-      "chg": 1.09,
+      "close": 3670.8,
+      "chg": 1.19,
       "date": "2026-12-02"
     }
   ],
   "missing": [],
   "gap": {
-    "futures": 61000.0,
+    "futures": 61110.0,
     "nikkei": 60632.73,
-    "gap": 0.61
+    "gap": 0.79
   },
   "imminent": [
     "米 11月雇用統計（22:30）"
