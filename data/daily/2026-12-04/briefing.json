@@ -4,8 +4,8 @@
     {
       "label": "日経225先物（CME・円建て）",
       "ticker": "NIY=F",
-      "close": 61700.0,
-      "chg": 0.9,
+      "close": 61790.0,
+      "chg": 1.05,
       "date": "2026-12-03"
     },
     {
@@ -18,14 +18,14 @@
     {
       "label": "NYダウ",
       "ticker": "^DJI",
-      "close": 51156.4,
+      "close": 51156.87,
       "chg": -0.2,
       "date": "2026-12-03"
     },
     {
       "label": "S&P500",
       "ticker": "^GSPC",
-      "close": 7405.89,
+      "close": 7405.98,
       "chg": 0.06,
       "date": "2026-12-03"
     },
@@ -39,22 +39,22 @@
     {
       "label": "フィラデルフィア半導体指数",
       "ticker": "^SOX",
-      "close": 10002.26,
+      "close": 10002.29,
       "chg": 3.9,
       "date": "2026-12-03"
     },
     {
       "label": "VIX（恐怖指数）",
       "ticker": "^VIX",
-      "close": 18.6,
-      "chg": 1.2,
+      "close": 18.47,
+      "chg": 0.49,
       "date": "2026-12-03"
     },
     {
       "label": "ドル円",
       "ticker": "JPY=X",
-      "close": 160.88,
-      "chg": 0.11,
+      "close": 160.86,
+      "chg": 0.09,
       "date": "2026-12-03"
     },
     {
@@ -67,28 +67,28 @@
     {
       "label": "WTI原油",
       "ticker": "CL=F",
-      "close": 84.21,
-      "chg": -3.2,
+      "close": 84.22,
+      "chg": -3.18,
       "date": "2026-12-03"
     },
     {
       "label": "金",
       "ticker": "GC=F",
-      "close": 3767.7,
-      "chg": 2.4,
+      "close": 3767.6,
+      "chg": 2.39,
       "date": "2026-12-03"
     }
   ],
   "missing": [],
   "gap": {
-    "futures": 61700.0,
+    "futures": 61790.0,
     "nikkei": 61609.9,
-    "gap": 0.15
+    "gap": 0.29
   },
   "imminent": [
     "米 11月雇用統計（22:30）"
   ],
-  "mood": "中立",
+  "mood": "リスクオン（強気）",
   "health": [],
   "trend25": {
     "close": 61609.9,
