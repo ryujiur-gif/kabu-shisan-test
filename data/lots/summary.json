@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-03",
+  "asof": "2026-12-04",
   "lot": 100,
   "scenarios": [
     {
@@ -17,16 +17,16 @@
       "n_short": 9,
       "holdings": [],
       "last_day_chg": 0.0,
-      "asof": "2026-12-03"
+      "asof": "2026-12-04"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2999050,
+      "total": 2998950,
       "ret": -0.03,
       "fees": 583,
       "tax": 0,
-      "net": 2998467,
+      "net": 2998367,
       "net_ret": -0.05,
       "cash_ratio": 0.951,
       "n_orders": 9,
@@ -39,17 +39,17 @@
           "shares": 100
         }
       ],
-      "last_day_chg": 0.0,
-      "asof": "2026-12-03"
+      "last_day_chg": -0.14,
+      "asof": "2026-12-04"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4994250,
-      "ret": -0.11,
+      "total": 4994050,
+      "ret": -0.12,
       "fees": 1221,
       "tax": 0,
-      "net": 4993029,
+      "net": 4992829,
       "net_ret": -0.14,
       "cash_ratio": 0.941,
       "n_orders": 9,
@@ -62,19 +62,19 @@
           "shares": 200
         }
       ],
-      "last_day_chg": 0.0,
-      "asof": "2026-12-03"
+      "last_day_chg": -0.17,
+      "asof": "2026-12-04"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9930250,
-      "ret": -0.7,
+      "total": 9932950,
+      "ret": -0.67,
       "fees": 3509,
       "tax": 0,
-      "net": 9926741,
-      "net_ret": -0.73,
-      "cash_ratio": 0.897,
+      "net": 9929441,
+      "net_ret": -0.71,
+      "cash_ratio": 0.896,
       "n_orders": 9,
       "n_bought": 6,
       "n_short": 3,
@@ -90,11 +90,11 @@
           "shares": 400
         }
       ],
-      "last_day_chg": 0.0,
-      "asof": "2026-12-03"
+      "last_day_chg": -0.17,
+      "asof": "2026-12-04"
     }
   ],
-  "main_ret": -2.52,
-  "bench_ret": 6.3,
-  "main_asof": "2026-12-03"
+  "main_ret": -2.67,
+  "bench_ret": 3.42,
+  "main_asof": "2026-12-04"
 }
