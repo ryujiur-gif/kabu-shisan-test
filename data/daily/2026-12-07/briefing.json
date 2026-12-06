@@ -1,0 +1,106 @@
+{
+  "today": "2026-12-07",
+  "market": [
+    {
+      "label": "日経225先物（CME・円建て）",
+      "ticker": "NIY=F",
+      "close": 60150.0,
+      "chg": -2.65,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "日経平均",
+      "ticker": "^N225",
+      "close": 59944.73,
+      "chg": -2.7,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "NYダウ",
+      "ticker": "^DJI",
+      "close": 50760.79,
+      "chg": -0.77,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "S&P500",
+      "ticker": "^GSPC",
+      "close": 7297.07,
+      "chg": -1.47,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "ナスダック総合",
+      "ticker": "^IXIC",
+      "close": 24186.78,
+      "chg": -2.37,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "フィラデルフィア半導体指数",
+      "ticker": "^SOX",
+      "close": 9362.48,
+      "chg": -6.4,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "VIX（恐怖指数）",
+      "ticker": "^VIX",
+      "close": 21.67,
+      "chg": 17.39,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "ドル円",
+      "ticker": "JPY=X",
+      "close": 160.65,
+      "chg": -0.18,
+      "date": "2026-12-06"
+    },
+    {
+      "label": "米10年国債利回り",
+      "ticker": "^TNX",
+      "close": 5.02,
+      "chg": -1.06,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "WTI原油",
+      "ticker": "CL=F",
+      "close": 83.15,
+      "chg": -1.43,
+      "date": "2026-12-04"
+    },
+    {
+      "label": "金",
+      "ticker": "GC=F",
+      "close": 3783.3,
+      "chg": 0.33,
+      "date": "2026-12-04"
+    }
+  ],
+  "missing": [],
+  "gap": {
+    "futures": 60150.0,
+    "nikkei": 59944.73,
+    "gap": 0.34
+  },
+  "imminent": [
+    "FOMC（結果は12/10早朝・日本時間。SEP・ドットチャートあり）"
+  ],
+  "mood": "リスクオフ（警戒）",
+  "health": [],
+  "trend25": {
+    "close": 59944.73,
+    "ma25": 60083.45,
+    "dev": -0.23,
+    "above": false,
+    "cap": 0.3,
+    "high": {
+      "n": 0,
+      "avg_x": null,
+      "proven": false
+    }
+  },
+  "lot": 100
+}
