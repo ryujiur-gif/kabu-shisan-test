@@ -1,16 +1,16 @@
 {
- "today": "2026-12-07",
- "asof": "2026-12-04",
+ "today": "2026-12-08",
+ "asof": "2026-12-07",
  "portfolio": {
-  "asof": "2026-12-04",
-  "days": 19,
-  "mine": -2.67,
-  "bench": 3.42,
-  "diff": -6.09,
-  "cash_part": -5.67,
-  "selection_part": -0.81,
-  "avg_cash_ratio": 72,
-  "days_cash_over": 12
+  "asof": "2026-12-07",
+  "days": 20,
+  "mine": -2.75,
+  "bench": 2.87,
+  "diff": -5.62,
+  "cash_part": -5.21,
+  "selection_part": -0.83,
+  "avg_cash_ratio": 73,
+  "days_cash_over": 13
  },
  "overall": {
   "n": 9,
@@ -47,10 +47,10 @@
    "vol_ratio": 1.52,
    "cross": null,
    "gap_open": 1.13,
-   "days": 19,
-   "latest": 4.08,
-   "asof": "2026-12-04",
-   "latest_x": 0.66,
+   "days": 20,
+   "latest": 4.2,
+   "asof": "2026-12-07",
+   "latest_x": 1.33,
    "sell_date": null,
    "r1": 3.11,
    "x1": 1.7,
@@ -60,8 +60,8 @@
    "x5": 0.53,
    "r10": 4.15,
    "x10": 6.78,
-   "r20": null,
-   "x20": null,
+   "r20": 4.2,
+   "x20": 1.33,
    "ret": 6.02,
    "x": 0.53,
    "basis": "5日後",
@@ -91,10 +91,10 @@
    "vol_ratio": 1.14,
    "cross": null,
    "gap_open": 0.81,
-   "days": 19,
-   "latest": 9.74,
-   "asof": "2026-12-04",
-   "latest_x": 6.32,
+   "days": 20,
+   "latest": 8.53,
+   "asof": "2026-12-07",
+   "latest_x": 5.66,
    "sell_date": null,
    "r1": 2.76,
    "x1": 1.35,
@@ -104,8 +104,8 @@
    "x5": 1.47,
    "r10": 2.23,
    "x10": 4.86,
-   "r20": null,
-   "x20": null,
+   "r20": 8.53,
+   "x20": 5.66,
    "ret": 6.96,
    "x": 1.47,
    "basis": "5日後",
@@ -137,10 +137,10 @@
    "vol_ratio": 1.15,
    "cross": null,
    "gap_open": 4.71,
-   "days": 18,
-   "latest": -0.83,
-   "asof": "2026-12-04",
-   "latest_x": -1.79,
+   "days": 19,
+   "latest": -2.14,
+   "asof": "2026-12-07",
+   "latest_x": -2.56,
    "sell_date": "2026-11-17",
    "r1": -2.83,
    "x1": -4.66,
@@ -183,10 +183,10 @@
    "vol_ratio": 3.51,
    "cross": "GC",
    "gap_open": 1.61,
-   "days": 18,
-   "latest": 3.54,
-   "asof": "2026-12-04",
-   "latest_x": 2.58,
+   "days": 19,
+   "latest": 3.43,
+   "asof": "2026-12-07",
+   "latest_x": 3.01,
    "sell_date": "2026-11-24",
    "r1": 0.7,
    "x1": -1.13,
@@ -232,10 +232,10 @@
    "vol_ratio": 3.05,
    "cross": "GC",
    "gap_open": 2.27,
-   "days": 17,
-   "latest": 9.41,
-   "asof": "2026-12-04",
-   "latest_x": 10.37,
+   "days": 18,
+   "latest": 8.15,
+   "asof": "2026-12-07",
+   "latest_x": 9.64,
    "sell_date": null,
    "r1": 3.07,
    "x1": 1.87,
@@ -275,10 +275,10 @@
    "vol_ratio": 2.93,
    "cross": null,
    "gap_open": 1.13,
-   "days": 16,
-   "latest": -4.77,
-   "asof": "2026-12-04",
-   "latest_x": -2.28,
+   "days": 17,
+   "latest": -5.88,
+   "asof": "2026-12-07",
+   "latest_x": -2.87,
    "sell_date": "2026-11-19",
    "r1": 2.4,
    "x1": 3.47,
@@ -322,10 +322,10 @@
    "vol_ratio": 0.72,
    "cross": null,
    "gap_open": 4.74,
-   "days": 15,
-   "latest": -4.69,
-   "asof": "2026-12-04",
-   "latest_x": -2.6,
+   "days": 16,
+   "latest": -6.1,
+   "asof": "2026-12-07",
+   "latest_x": -3.49,
    "sell_date": "2026-11-26",
    "r1": 0.96,
    "x1": 1.09,
@@ -371,10 +371,10 @@
    "vol_ratio": 4.2,
    "cross": null,
    "gap_open": -1.74,
-   "days": 15,
-   "latest": -7.33,
-   "asof": "2026-12-04",
-   "latest_x": -5.24,
+   "days": 16,
+   "latest": -10.66,
+   "asof": "2026-12-07",
+   "latest_x": -8.05,
    "sell_date": "2026-11-20",
    "r1": -0.9,
    "x1": -0.77,
@@ -419,10 +419,10 @@
    "vol_ratio": 0.72,
    "cross": "GC",
    "gap_open": 4.36,
-   "days": 14,
-   "latest": -4.42,
-   "asof": "2026-12-04",
-   "latest_x": -2.13,
+   "days": 15,
+   "latest": -7.35,
+   "asof": "2026-12-07",
+   "latest_x": -4.54,
    "sell_date": "2026-11-20",
    "r1": -1.52,
    "x1": 1.23,
@@ -457,7 +457,7 @@
    "realized_yen": -3960,
    "after5": 0.24,
    "after5_x": 1.34,
-   "after_latest": 8.63,
+   "after_latest": 7.2,
    "judge": "売って正解・妥当"
   },
   {
@@ -473,7 +473,7 @@
    "realized_yen": 1770,
    "after5": -2.27,
    "after5_x": -1.17,
-   "after_latest": 2.44,
+   "after_latest": 1.31,
    "judge": "売って正解・妥当"
   },
   {
@@ -489,7 +489,7 @@
    "realized_yen": 0,
    "after5": -0.81,
    "after5_x": 2.57,
-   "after_latest": 9.41,
+   "after_latest": 8.15,
    "judge": "売って正解・妥当"
   },
   {
@@ -505,7 +505,7 @@
    "realized_yen": -7720,
    "after5": -2.57,
    "after5_x": 0.02,
-   "after_latest": 3.51,
+   "after_latest": 2.3,
    "judge": "売って正解・妥当"
   },
   {
@@ -521,7 +521,7 @@
    "realized_yen": -5755,
    "after5": 6.69,
    "after5_x": 6.42,
-   "after_latest": 7.26,
+   "after_latest": 3.41,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -537,7 +537,7 @@
    "realized_yen": -11280,
    "after5": 3.66,
    "after5_x": 3.39,
-   "after_latest": 7.67,
+   "after_latest": 4.37,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -553,7 +553,7 @@
    "realized_yen": -885,
    "after5": 3.96,
    "after5_x": -1.41,
-   "after_latest": 5.44,
+   "after_latest": 5.32,
    "judge": "売って正解・妥当"
   },
   {
@@ -569,20 +569,20 @@
    "realized_yen": -7837,
    "after5": 5.73,
    "after5_x": 0.15,
-   "after_latest": 3.34,
+   "after_latest": 1.81,
    "judge": "早売り（売った後に上昇）"
   }
  ],
  "outlook_stats": {
   "上昇": {
-   "n": 20,
-   "hit": 35,
-   "avg_r5": -2.22
+   "n": 22,
+   "hit": 32,
+   "avg_r5": -2.03
   },
   "横ばい": {
-   "n": 46,
-   "hit": 41,
-   "avg_r5": -0.54
+   "n": 47,
+   "hit": 43,
+   "avg_r5": -0.51
   },
   "下落": {
    "n": 4,
@@ -590,30 +590,12 @@
    "avg_r5": -6.79
   },
   "全体": {
-   "n": 70,
-   "hit": 43,
-   "avg_r5": -1.38
+   "n": 73,
+   "hit": 42,
+   "avg_r5": -1.31
   }
  },
  "outlook_misses": [
-  {
-   "date": "2026-11-19",
-   "code": "8725",
-   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
-   "outlook": "横ばい",
-   "r1": -1.94,
-   "r5": 3.72,
-   "hit": false
-  },
-  {
-   "date": "2026-11-19",
-   "code": "8309",
-   "name": "三井住友トラストグループ",
-   "outlook": "横ばい",
-   "r1": 1.09,
-   "r5": -3.95,
-   "hit": false
-  },
   {
    "date": "2026-11-19",
    "code": "8411",
@@ -684,6 +666,24 @@
    "outlook": "横ばい",
    "r1": 1.68,
    "r5": 10.38,
+   "hit": false
+  },
+  {
+   "date": "2026-12-01",
+   "code": "8725",
+   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+   "outlook": "上昇",
+   "r1": 0.79,
+   "r5": -0.85,
+   "hit": false
+  },
+  {
+   "date": "2026-12-01",
+   "code": "3402",
+   "name": "東レ",
+   "outlook": "上昇",
+   "r1": 1.76,
+   "r5": 0.59,
    "hit": false
   }
  ],

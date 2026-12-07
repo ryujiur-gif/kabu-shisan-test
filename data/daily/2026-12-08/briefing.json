@@ -1,0 +1,106 @@
+{
+  "today": "2026-12-08",
+  "market": [
+    {
+      "label": "日経225先物（CME・円建て）",
+      "ticker": "NIY=F",
+      "close": 58990.0,
+      "chg": -1.93,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "日経平均",
+      "ticker": "^N225",
+      "close": 59623.36,
+      "chg": -0.54,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "NYダウ",
+      "ticker": "^DJI",
+      "close": 50420.61,
+      "chg": -0.67,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "S&P500",
+      "ticker": "^GSPC",
+      "close": 7222.54,
+      "chg": -1.02,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "ナスダック総合",
+      "ticker": "^IXIC",
+      "close": 23826.04,
+      "chg": -1.49,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "フィラデルフィア半導体指数",
+      "ticker": "^SOX",
+      "close": 8991.85,
+      "chg": -3.96,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "VIX（恐怖指数）",
+      "ticker": "^VIX",
+      "close": 23.26,
+      "chg": 7.34,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "ドル円",
+      "ticker": "JPY=X",
+      "close": 160.35,
+      "chg": -0.36,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "米10年国債利回り",
+      "ticker": "^TNX",
+      "close": 5.0,
+      "chg": -0.36,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "WTI原油",
+      "ticker": "CL=F",
+      "close": 81.22,
+      "chg": -2.32,
+      "date": "2026-12-07"
+    },
+    {
+      "label": "金",
+      "ticker": "GC=F",
+      "close": 3804.0,
+      "chg": 0.55,
+      "date": "2026-12-07"
+    }
+  ],
+  "missing": [],
+  "gap": {
+    "futures": 58990.0,
+    "nikkei": 59623.36,
+    "gap": -1.06
+  },
+  "imminent": [
+    "FOMC（結果は12/10早朝・日本時間。SEP・ドットチャートあり）"
+  ],
+  "mood": "中立",
+  "health": [],
+  "trend25": {
+    "close": 59623.36,
+    "ma25": 59882.0,
+    "dev": -0.43,
+    "above": false,
+    "cap": 0.3,
+    "high": {
+      "n": 0,
+      "avg_x": null,
+      "proven": false
+    }
+  },
+  "lot": 100
+}
