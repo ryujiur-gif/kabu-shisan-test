@@ -1,0 +1,107 @@
+{
+  "today": "2026-12-09",
+  "market": [
+    {
+      "label": "日経225先物（CME・円建て）",
+      "ticker": "NIY=F",
+      "close": 59530.0,
+      "chg": 0.79,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "日経平均",
+      "ticker": "^N225",
+      "close": 60012.33,
+      "chg": 0.65,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "NYダウ",
+      "ticker": "^DJI",
+      "close": 50738.8,
+      "chg": 0.63,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "S&P500",
+      "ticker": "^GSPC",
+      "close": 7257.08,
+      "chg": 0.48,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "ナスダック総合",
+      "ticker": "^IXIC",
+      "close": 24026.11,
+      "chg": 0.84,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "フィラデルフィア半導体指数",
+      "ticker": "^SOX",
+      "close": 8933.82,
+      "chg": -0.65,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "VIX（恐怖指数）",
+      "ticker": "^VIX",
+      "close": 21.83,
+      "chg": -6.15,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "ドル円",
+      "ticker": "JPY=X",
+      "close": 160.7,
+      "chg": -0.03,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "米10年国債利回り",
+      "ticker": "^TNX",
+      "close": 5.0,
+      "chg": 0.0,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "WTI原油",
+      "ticker": "CL=F",
+      "close": 82.25,
+      "chg": 0.81,
+      "date": "2026-12-08"
+    },
+    {
+      "label": "金",
+      "ticker": "GC=F",
+      "close": 3783.6,
+      "chg": -0.03,
+      "date": "2026-12-08"
+    }
+  ],
+  "missing": [],
+  "gap": {
+    "futures": 59530.0,
+    "nikkei": 60012.33,
+    "gap": -0.8
+  },
+  "imminent": [
+    "FOMC（結果は12/10早朝・日本時間。SEP・ドットチャートあり）",
+    "米 11月CPI（22:30）"
+  ],
+  "mood": "中立",
+  "health": [],
+  "trend25": {
+    "close": 60012.33,
+    "ma25": 59750.89,
+    "dev": 0.44,
+    "above": true,
+    "cap": 0.3,
+    "high": {
+      "n": 0,
+      "avg_x": null,
+      "proven": false
+    }
+  },
+  "lot": 100
+}
