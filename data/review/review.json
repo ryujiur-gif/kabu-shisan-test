@@ -1,16 +1,16 @@
 {
- "today": "2026-12-09",
- "asof": "2026-12-08",
+ "today": "2026-12-10",
+ "asof": "2026-12-09",
  "portfolio": {
-  "asof": "2026-12-08",
-  "days": 21,
-  "mine": -2.89,
-  "bench": 3.54,
-  "diff": -6.43,
-  "cash_part": -5.77,
-  "selection_part": -1.06,
+  "asof": "2026-12-09",
+  "days": 22,
+  "mine": -2.94,
+  "bench": 2.41,
+  "diff": -5.35,
+  "cash_part": -4.82,
+  "selection_part": -0.97,
   "avg_cash_ratio": 74,
-  "days_cash_over": 14
+  "days_cash_over": 15
  },
  "overall": {
   "n": 9,
@@ -47,10 +47,10 @@
    "vol_ratio": 1.52,
    "cross": null,
    "gap_open": 1.13,
-   "days": 21,
-   "latest": 1.14,
-   "asof": "2026-12-08",
-   "latest_x": -2.4,
+   "days": 22,
+   "latest": 1.78,
+   "asof": "2026-12-09",
+   "latest_x": -0.63,
    "sell_date": null,
    "r1": 3.11,
    "x1": 1.7,
@@ -91,10 +91,10 @@
    "vol_ratio": 1.14,
    "cross": null,
    "gap_open": 0.81,
-   "days": 21,
-   "latest": 8.35,
-   "asof": "2026-12-08",
-   "latest_x": 4.81,
+   "days": 22,
+   "latest": 7.65,
+   "asof": "2026-12-09",
+   "latest_x": 5.24,
    "sell_date": null,
    "r1": 2.76,
    "x1": 1.35,
@@ -137,10 +137,10 @@
    "vol_ratio": 1.15,
    "cross": null,
    "gap_open": 4.71,
-   "days": 20,
-   "latest": -1.92,
-   "asof": "2026-12-08",
-   "latest_x": -3.0,
+   "days": 21,
+   "latest": -3.52,
+   "asof": "2026-12-09",
+   "latest_x": -3.49,
    "sell_date": "2026-11-17",
    "r1": -2.83,
    "x1": -4.66,
@@ -183,10 +183,10 @@
    "vol_ratio": 3.51,
    "cross": "GC",
    "gap_open": 1.61,
-   "days": 20,
-   "latest": 2.66,
-   "asof": "2026-12-08",
-   "latest_x": 1.58,
+   "days": 21,
+   "latest": 2.31,
+   "asof": "2026-12-09",
+   "latest_x": 2.34,
    "sell_date": "2026-11-24",
    "r1": 0.7,
    "x1": -1.13,
@@ -232,10 +232,10 @@
    "vol_ratio": 3.05,
    "cross": "GC",
    "gap_open": 2.27,
-   "days": 19,
-   "latest": 8.37,
-   "asof": "2026-12-08",
-   "latest_x": 9.22,
+   "days": 20,
+   "latest": 7.04,
+   "asof": "2026-12-09",
+   "latest_x": 8.97,
    "sell_date": null,
    "r1": 3.07,
    "x1": 1.87,
@@ -245,8 +245,8 @@
    "x5": 0.86,
    "r10": -0.81,
    "x10": 5.0,
-   "r20": null,
-   "x20": null,
+   "r20": 7.04,
+   "x20": 8.97,
    "ret": -1.89,
    "x": 0.86,
    "basis": "5日後",
@@ -275,10 +275,10 @@
    "vol_ratio": 2.93,
    "cross": null,
    "gap_open": 1.13,
-   "days": 18,
-   "latest": -5.26,
-   "asof": "2026-12-08",
-   "latest_x": -2.88,
+   "days": 19,
+   "latest": -6.51,
+   "asof": "2026-12-09",
+   "latest_x": -3.06,
    "sell_date": "2026-11-19",
    "r1": 2.4,
    "x1": 3.47,
@@ -322,10 +322,10 @@
    "vol_ratio": 0.72,
    "cross": null,
    "gap_open": 4.74,
-   "days": 17,
-   "latest": -5.0,
-   "asof": "2026-12-08",
-   "latest_x": -3.02,
+   "days": 18,
+   "latest": -6.5,
+   "asof": "2026-12-09",
+   "latest_x": -3.45,
    "sell_date": "2026-11-26",
    "r1": 0.96,
    "x1": 1.09,
@@ -371,10 +371,10 @@
    "vol_ratio": 4.2,
    "cross": null,
    "gap_open": -1.74,
-   "days": 17,
-   "latest": -8.9,
-   "asof": "2026-12-08",
-   "latest_x": -6.92,
+   "days": 18,
+   "latest": -10.26,
+   "asof": "2026-12-09",
+   "latest_x": -7.21,
    "sell_date": "2026-11-20",
    "r1": -0.9,
    "x1": -0.77,
@@ -419,10 +419,10 @@
    "vol_ratio": 0.72,
    "cross": "GC",
    "gap_open": 4.36,
-   "days": 16,
-   "latest": -5.01,
-   "asof": "2026-12-08",
-   "latest_x": -2.83,
+   "days": 17,
+   "latest": -8.48,
+   "asof": "2026-12-09",
+   "latest_x": -5.23,
    "sell_date": "2026-11-20",
    "r1": -1.52,
    "x1": 1.23,
@@ -457,7 +457,7 @@
    "realized_yen": -3960,
    "after5": 0.24,
    "after5_x": 1.34,
-   "after_latest": 7.44,
+   "after_latest": 5.68,
    "judge": "売って正解・妥当"
   },
   {
@@ -473,7 +473,7 @@
    "realized_yen": 1770,
    "after5": -2.27,
    "after5_x": -1.17,
-   "after_latest": 1.15,
+   "after_latest": 0.49,
    "judge": "売って正解・妥当"
   },
   {
@@ -489,7 +489,7 @@
    "realized_yen": 0,
    "after5": -0.81,
    "after5_x": 2.57,
-   "after_latest": 8.37,
+   "after_latest": 7.04,
    "judge": "売って正解・妥当"
   },
   {
@@ -505,7 +505,7 @@
    "realized_yen": -7720,
    "after5": -2.57,
    "after5_x": 0.02,
-   "after_latest": 2.97,
+   "after_latest": 1.62,
    "judge": "売って正解・妥当"
   },
   {
@@ -521,7 +521,7 @@
    "realized_yen": -5755,
    "after5": 6.69,
    "after5_x": 6.42,
-   "after_latest": 5.44,
+   "after_latest": 3.87,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -537,7 +537,7 @@
    "realized_yen": -11280,
    "after5": 3.66,
    "after5_x": 3.39,
-   "after_latest": 7.01,
+   "after_latest": 3.1,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -553,7 +553,7 @@
    "realized_yen": -885,
    "after5": 3.96,
    "after5_x": -1.41,
-   "after_latest": 4.53,
+   "after_latest": 4.18,
    "judge": "売って正解・妥当"
   },
   {
@@ -569,20 +569,20 @@
    "realized_yen": -7837,
    "after5": 5.73,
    "after5_x": 0.15,
-   "after_latest": 3.0,
+   "after_latest": 1.38,
    "judge": "早売り（売った後に上昇）"
   }
  ],
  "outlook_stats": {
   "上昇": {
-   "n": 24,
-   "hit": 29,
-   "avg_r5": -1.98
+   "n": 26,
+   "hit": 27,
+   "avg_r5": -1.97
   },
   "横ばい": {
-   "n": 48,
-   "hit": 44,
-   "avg_r5": -0.55
+   "n": 49,
+   "hit": 45,
+   "avg_r5": -0.57
   },
   "下落": {
    "n": 4,
@@ -590,30 +590,12 @@
    "avg_r5": -6.79
   },
   "全体": {
-   "n": 76,
+   "n": 79,
    "hit": 42,
-   "avg_r5": -1.33
+   "avg_r5": -1.34
   }
  },
  "outlook_misses": [
-  {
-   "date": "2026-11-24",
-   "code": "3402",
-   "name": "東レ",
-   "outlook": "横ばい",
-   "r1": 2.17,
-   "r5": 12.52,
-   "hit": false
-  },
-  {
-   "date": "2026-11-25",
-   "code": "8725",
-   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
-   "outlook": "横ばい",
-   "r1": 5.0,
-   "r5": 5.38,
-   "hit": false
-  },
   {
    "date": "2026-11-25",
    "code": "3402",
@@ -684,6 +666,24 @@
    "outlook": "上昇",
    "r1": 0.07,
    "r5": -0.95,
+   "hit": false
+  },
+  {
+   "date": "2026-12-03",
+   "code": "3402",
+   "name": "東レ",
+   "outlook": "上昇",
+   "r1": 2.84,
+   "r5": -2.23,
+   "hit": false
+  },
+  {
+   "date": "2026-12-03",
+   "code": "8725",
+   "name": "ＭＳ＆ＡＤインシュアランスグループホールディングス",
+   "outlook": "上昇",
+   "r1": -0.07,
+   "r5": -1.55,
    "hit": false
   }
  ],

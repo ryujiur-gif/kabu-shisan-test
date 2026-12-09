@@ -1,0 +1,107 @@
+{
+  "today": "2026-12-10",
+  "market": [
+    {
+      "label": "日経225先物（CME・円建て）",
+      "ticker": "NIY=F",
+      "close": 60385.0,
+      "chg": 1.28,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "日経平均",
+      "ticker": "^N225",
+      "close": 59354.99,
+      "chg": -1.1,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "NYダウ",
+      "ticker": "^DJI",
+      "close": 50735.17,
+      "chg": -0.01,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "S&P500",
+      "ticker": "^GSPC",
+      "close": 7258.07,
+      "chg": 0.01,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "ナスダック総合",
+      "ticker": "^IXIC",
+      "close": 24063.38,
+      "chg": 0.16,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "フィラデルフィア半導体指数",
+      "ticker": "^SOX",
+      "close": 9228.14,
+      "chg": 3.29,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "VIX（恐怖指数）",
+      "ticker": "^VIX",
+      "close": 20.73,
+      "chg": -5.04,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "ドル円",
+      "ticker": "JPY=X",
+      "close": 161.0,
+      "chg": 0.42,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "米10年国債利回り",
+      "ticker": "^TNX",
+      "close": 4.94,
+      "chg": -1.34,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "WTI原油",
+      "ticker": "CL=F",
+      "close": 82.32,
+      "chg": 0.04,
+      "date": "2026-12-09"
+    },
+    {
+      "label": "金",
+      "ticker": "GC=F",
+      "close": 3859.7,
+      "chg": 1.65,
+      "date": "2026-12-09"
+    }
+  ],
+  "missing": [],
+  "gap": {
+    "futures": 60385.0,
+    "nikkei": 59354.99,
+    "gap": 1.74
+  },
+  "imminent": [
+    "FOMC（結果は12/10早朝・日本時間。SEP・ドットチャートあり）",
+    "米 11月CPI（22:30）"
+  ],
+  "mood": "中立",
+  "health": [],
+  "trend25": {
+    "close": 59354.99,
+    "ma25": 59601.82,
+    "dev": -0.41,
+    "above": false,
+    "cap": 0.3,
+    "high": {
+      "n": 0,
+      "avg_x": null,
+      "proven": false
+    }
+  },
+  "lot": 100
+}
