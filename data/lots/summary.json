@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-09",
+  "asof": "2026-12-10",
   "lot": 100,
   "scenarios": [
     {
@@ -17,17 +17,17 @@
       "n_short": 9,
       "holdings": [],
       "last_day_chg": 0.0,
-      "asof": "2026-12-09"
+      "asof": "2026-12-10"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2995750,
-      "ret": -0.14,
+      "total": 2996500,
+      "ret": -0.12,
       "fees": 583,
       "tax": 0,
-      "net": 2995167,
-      "net_ret": -0.16,
+      "net": 2995917,
+      "net_ret": -0.14,
       "cash_ratio": 0.952,
       "n_orders": 9,
       "n_bought": 2,
@@ -39,18 +39,18 @@
           "shares": 100
         }
       ],
-      "last_day_chg": -0.06,
-      "asof": "2026-12-09"
+      "last_day_chg": 0.03,
+      "asof": "2026-12-10"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4987650,
-      "ret": -0.25,
+      "total": 4989150,
+      "ret": -0.22,
       "fees": 1221,
       "tax": 0,
-      "net": 4986429,
-      "net_ret": -0.27,
+      "net": 4987929,
+      "net_ret": -0.24,
       "cash_ratio": 0.942,
       "n_orders": 9,
       "n_bought": 3,
@@ -62,39 +62,34 @@
           "shares": 200
         }
       ],
-      "last_day_chg": -0.07,
-      "asof": "2026-12-09"
+      "last_day_chg": 0.03,
+      "asof": "2026-12-10"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9910450,
-      "ret": -0.9,
+      "total": 9916550,
+      "ret": -0.83,
       "fees": 3509,
       "tax": 0,
-      "net": 9906941,
-      "net_ret": -0.93,
-      "cash_ratio": 0.898,
+      "net": 9913041,
+      "net_ret": -0.87,
+      "cash_ratio": 0.941,
       "n_orders": 9,
       "n_bought": 6,
       "n_short": 3,
       "holdings": [
-        {
-          "code": "9022",
-          "name": "東海旅客鉄道",
-          "shares": 100
-        },
         {
           "code": "3402",
           "name": "東レ",
           "shares": 400
         }
       ],
-      "last_day_chg": -0.05,
-      "asof": "2026-12-09"
+      "last_day_chg": 0.06,
+      "asof": "2026-12-10"
     }
   ],
-  "main_ret": -2.94,
-  "bench_ret": 2.41,
-  "main_asof": "2026-12-09"
+  "main_ret": -2.86,
+  "bench_ret": 3.2,
+  "main_asof": "2026-12-10"
 }
