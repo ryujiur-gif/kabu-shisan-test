@@ -105,6 +105,7 @@ def run(today: str, root: Path, universe=None, check_note_files: bool = True, wa
     last_date = max((t["date"] for t in trades), default=None)
     last = [t for t in trades if t["date"] == last_date]
     from kabu import lots as _lots
+    from kabu import whatif as _whatif
     cfg_p = root / "config.json"
     cfg = json.loads(cfg_p.read_text(encoding="utf-8")) if cfg_p.exists() else {}
     site_url = cfg.get("site_url", "")
@@ -122,7 +123,7 @@ def run(today: str, root: Path, universe=None, check_note_files: bool = True, wa
         encoding="utf-8")
     (root / "docs").mkdir(exist_ok=True)
     (root / "docs" / "index.html").write_text(build_site(state, hist, trades, order, review=review, sectors=sectors, fee_rate=fee_rate,
-                                                        lots=_lots.load(root)),
+                                                        lots=_lots.load(root), whatif=_whatif.load(root)),
         encoding="utf-8")
     return 0, []
 

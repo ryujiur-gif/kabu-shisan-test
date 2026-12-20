@@ -297,8 +297,9 @@ def stats_section(state, history_rows, trades_rows, sectors=None, fee_rate: floa
 
 
 def build_site(state, history_rows, trades_rows, order, review=None, sectors=None, fee_rate: float = 0.0,
-               lots=None) -> str:
+               lots=None, whatif=None) -> str:
     from kabu.lots import site_section as lot_section
+    from kabu.whatif import site_section as whatif_section
     closes = state.get("last_closes", {})
     if history_rows:
         h = history_rows[-1]
@@ -353,6 +354,7 @@ def build_site(state, history_rows, trades_rows, order, review=None, sectors=Non
 <section class="card"><h2>最新の予想（{_e(order['date'] if order else '-')}）</h2>{picks}</section>
 {review_section(review)}
 {stats_section(state, history_rows, trades_rows, sectors, fee_rate)}
+{whatif_section(whatif)}
 {lot_section(lots)}
 <section class="card"><h2>持ち株</h2><div class="scroll"><table><tr><th>銘柄</th><th>株数</th><th>取得単価</th><th>現在値</th><th>損益</th></tr>{hold_rows}</table></div>
 <p class="sub" style="margin:8px 0 0">現金：{_yen(state['cash'])}</p></section>
