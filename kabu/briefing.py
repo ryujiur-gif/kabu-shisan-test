@@ -431,7 +431,7 @@ def trend_lines(t: dict | None, f: dict | None, lot: int, holdings_value: int | 
                 left = int(f["total"] * cap) - f["stock_value"]
                 room = f"。いまの株は総資産の{f['stock_value'] / f['total']:.0%}で、上限まであと **{max(left, 0):,}円**"
             L.append(f"- 日経平均 {t['close']:,.0f} は25日線 {t['ma25']:,.0f} より下（{t['dev']:+.2f}%）→ **地合いが弱い：株の合計は総資産の"
-                     f"{cap:.0%}まで、新しい買いは期待度「高」のみ**{room}")
+                     f"{cap:.0%}まで、新しい買いは期待度「高」「中」のみ**{room}")
         h = t.get("high") or {}
         avg = "-" if h.get("avg_x") is None else f"{h['avg_x']:+.2f}%"
         L.append(f"- 期待度「高」の実績：評価済み {h.get('n', 0)}件・日経平均との差の平均 {avg}。"

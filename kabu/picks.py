@@ -3,6 +3,11 @@ import csv
 from pathlib import Path
 
 CONFIDENCES = ("高", "中", "低")
+# 制限がかかる日に買える期待度。2つの制限が重なっても必ず「中」が残るようにする
+# （2026-12-20：以前は「高」だけ と「低」だけ が重なり、1銘柄も買えない日が続いた）
+WEAK_CONFIDENCES = ("高", "中")     # 日経平均が25日線より下（地合いが弱い）
+EVENT_CONFIDENCES = ("中", "低")    # 今日〜明日に重要イベント
+EVENT_MAX_BUYS = 1                  # 重要イベントの前に買うのは1銘柄まで
 OUTLOOKS = ("上昇", "横ばい", "下落")
 OUTLOOK_WORDS = {"上昇": "まだ上がりそう", "横ばい": "横ばい", "下落": "まだ下がりそう"}
 
@@ -239,7 +244,7 @@ def check_sell_rules(order: dict, state: dict, trades: list[dict], today: str) -
 
 
 def check_lot_rules(order: dict, state: dict, indicators: dict | None, trend: dict | None, lot: int) -> list[str]:
-    """100株単位で買えるか（100株の代金が予定額以下か）と、地合いが弱い間の上限（期待度「高」のみ・株は総資産の30%まで）。
+    """100株単位で買えるか（100株の代金が予定額以下か）と、地合いが弱い間の上限（期待度「高」「中」のみ・株は総資産の30%まで）。
     値段は朝の資料の前日終値で試算する。"""
     from kabu.ledger import WEAK_STOCK_CAP, amount_for, funds, sell_shares
     errs = []
@@ -259,9 +264,9 @@ def check_lot_rules(order: dict, state: dict, indicators: dict | None, trend: di
     for b in buys:
         code, conf = b.get("code"), b.get("confidence")
         px = ((indicators or {}).get(code) or {}).get("close")
-        if weak and conf != "高":
-            errs.append(f"買い {code}：日経平均が25日線より下の間は、新しい買いは期待度「高」だけです（今は「{conf}」）。"
-                        "「高」と言える材料が無ければ見送ってください")
+        if weak and conf not in WEAK_CONFIDENCES:
+            errs.append(f"買い {code}：日経平均が25日線より下の間は、新しい買いは期待度「高」「中」だけです（今は「{conf}」）。"
+                        "材料か値動きが弱い銘柄は見送ってください")
         if not px or conf not in ("高", "中", "低"):
             continue
         cost = px * lot
@@ -286,6 +291,8 @@ def check_entry_rules(order: dict, indicators: dict | None, imminent: list | Non
                       earnings: dict | None = None, today: str | None = None) -> list[str]:
     """手順書で「買わない」と決めている条件を、数値で確かめる（朝の資料の指標がある日だけ）。"""
     errs = []
+    if imminent and len(order.get("buys", [])) > EVENT_MAX_BUYS:
+        errs.append(f"今日〜明日に重要イベント（{'・'.join(imminent[:2])}）があります。買いは{EVENT_MAX_BUYS}銘柄までにしてください")
     for b in order.get("buys", []):
         if earnings and today:
             from datetime import date
@@ -301,9 +308,9 @@ def check_entry_rules(order: dict, indicators: dict | None, imminent: list | Non
             errs.append(f"買い {b.get('code')} は RSI {rsi:.0f}（{RSI_LIMIT:.0f}以上）で過熱しています。見送ってください")
         if dev is not None and dev >= MA25_LIMIT:
             errs.append(f"買い {b.get('code')} は25日線から +{dev:.1f}%（+{MA25_LIMIT:.0f}%以上）離れています。見送ってください")
-        if imminent and b.get("confidence") in ("高", "中"):
+        if imminent and b.get("confidence") not in EVENT_CONFIDENCES:
             errs.append(f"今日〜明日に重要イベント（{'・'.join(imminent[:2])}）があります。"
-                        f"買い {b.get('code')} は見送るか、期待度を「低」にしてください")
+                        f"買い {b.get('code')} は期待度を「中」以下にするか、見送ってください")
     return errs
 
 

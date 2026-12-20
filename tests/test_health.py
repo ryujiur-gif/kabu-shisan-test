@@ -147,7 +147,8 @@ def test_entry_rules():
     ind = {"7203": {"rsi14": 80.0, "ma25_dev": 3.0}, "6758": {"rsi14": 50.0, "ma25_dev": 16.0}}
     errs = check_entry_rules(order, ind, [])
     assert len(errs) == 2 and "RSI 80" in errs[0] and "25日線" in errs[1]
-    errs = check_entry_rules(order, {}, ["米 FOMC"])
+    high = {"buys": [{"code": "7203", "confidence": "高"}]}
+    errs = check_entry_rules(high, {}, ["米 FOMC"])          # 重要イベントの前は「中」まで・1銘柄まで（2026-12-20）
     assert len(errs) == 1 and "7203" in errs[0]
     assert check_entry_rules(order, None, None) == []
 

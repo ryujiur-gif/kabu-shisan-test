@@ -1,4 +1,4 @@
-"""地合いの上限（日経平均が25日線より下なら株は30%まで・買いは期待度「高」のみ）と100株単位（2026-11-25）。"""
+"""地合いの上限（日経平均が25日線より下なら株は30%まで・買いは期待度「高」「中」のみ）と100株単位（2026-11-25）。"""
 import json
 from datetime import date
 
@@ -29,7 +29,7 @@ def test_trend25():
 def test_trend_lines_text():
     f = {"total": 1_000_000, "stock_value": 220_000}
     weak = "\n".join(trend_lines({"close": 58000, "ma25": 60000, "dev": -3.3, "above": False}, f, 100))
-    assert "地合いが弱い：株の合計は総資産の30%まで、新しい買いは期待度「高」のみ" in weak
+    assert "地合いが弱い：株の合計は総資産の30%まで、新しい買いは期待度「高」「中」のみ" in weak
     assert "上限まであと **80,000円**" in weak and "高 株価2,000円まで／中 株価1,000円まで／低 株価500円まで" in weak
     strong = "\n".join(trend_lines({"close": 61000, "ma25": 60000, "dev": 1.7, "above": True}, f, 100))
     assert "地合いの上限なし" in strong
@@ -59,9 +59,9 @@ def test_check_lot_rules():
     st["holdings"] = {"C": {"name": "c", "shares": 220, "avg_cost": 1000.0}}   # 株22%
     ind = {"A": {"close": 450.0}, "B": {"close": 2500.0}, "D": {"close": 900.0}}
     weak = {"above": False, "dev": -3.0}
-    # 地合いが弱い：期待度「中」はだめ
-    errs = check_lot_rules({"buys": [buy("A", "中")], "sells": []}, st, ind, weak, 100)
-    assert any("期待度「高」だけ" in e for e in errs)
+    # 地合いが弱い：期待度「低」はだめ
+    errs = check_lot_rules({"buys": [buy("A", "低")], "sells": []}, st, ind, weak, 100)
+    assert any("期待度「高」「中」だけ" in e for e in errs)
     # 100株の代金が予定額を超える
     errs = check_lot_rules({"buys": [buy("B")], "sells": []}, st, ind, None, 100)
     assert any("100株の代金（約250,000円）" in e and "株価2,000円以下" in e for e in errs)
@@ -106,7 +106,7 @@ def test_email_shows_regime_and_lot_plan():
     order = {"date": "2026-11-26", "summary": "s", "buys": [buy("A")], "sells": [], "holds": []}
     body = build_email(order, st, [], [], "u", trend={"above": False, "dev": -2.5},
                        indicators={"A": {"close": 640.0}}, lot=100)["body"]
-    assert "地合い：日経平均は25日線より下（-2.50%）→ 株は総資産の30%まで・新しい買いは期待度「高」のみ" in body
+    assert "地合い：日経平均は25日線より下（-2.50%）→ 株は総資産の30%まで・新しい買いは期待度「高」「中」のみ" in body
     assert "100株単位で約300株の見込み" in body and "新しい買いは100株単位です。" in body
 
 
@@ -162,3 +162,25 @@ def test_plain_summary_and_glossary():
     html = build_site(st, [], [], order)
     assert "ひとことで言うと：" in html and "<h2>ことばの説明</h2>" in html and "損切り" in html
     assert "【ひとことで言うと】" not in build_email({**order, "plain": ""}, st, [], [], "u")["body"]
+
+
+# ---- 制限が重なっても買える道が残ること（2026-12-20：弱い地合い＝「高」だけ、発表前＝「低」だけ で両立しなかった） ----
+
+def _errs(conf, weak, event, codes=("A",)):
+    from kabu.picks import check_entry_rules
+    st = new_state("x")
+    ind = {c: {"close": 450.0, "rsi14": 55, "ma25_dev": 2.0} for c in codes}
+    order = {"buys": [buy(c, conf) for c in codes], "sells": []}
+    return (check_entry_rules(order, ind, ["日銀会合"] if event else [])
+            + check_lot_rules(order, st, ind, {"above": not weak, "cap": 0.30}, 100))
+
+
+def test_some_confidence_is_always_allowed():
+    allowed = {(w, e): {c for c in "高中低" if not _errs(c, w, e)} for w in (False, True) for e in (False, True)}
+    assert allowed == {(False, False): {"高", "中", "低"}, (False, True): {"中", "低"},
+                       (True, False): {"高", "中"}, (True, True): {"中"}}
+
+
+def test_event_day_allows_only_one_buy():
+    assert _errs("中", False, False, ("A", "B")) == []
+    assert any("1銘柄まで" in e for e in _errs("中", False, True, ("A", "B")))

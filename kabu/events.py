@@ -73,7 +73,7 @@ def events_lines(events: list[dict], today: date) -> list[str]:
         L.append(f"- {_span(e)} {e['event']}（重要度：{e['importance'] or '-'}）{flag} {e['note']}".rstrip())
     hi = imminent_high(events, today)
     if hi:
-        L.append(f"- **今日〜明日に重要イベント（{'・'.join(e['event'] for e in hi)}）→ 買いは原則見送り。買うなら期待度「低」まで**")
+        L.append(f"- **今日〜明日に重要イベント（{'・'.join(e['event'] for e in hi)}）→ 買いは1銘柄・期待度「中」まで**")
     chk = last_checked(events)
     tail = "7日以上たっているので、手順3で今後3週間の予定を調べて data/events.csv を更新すること" \
         if needs_review(events, today) else "更新は不要"
