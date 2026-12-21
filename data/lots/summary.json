@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-18",
+  "asof": "2026-12-21",
   "lot": 100,
   "scenarios": [
     {
@@ -17,18 +17,18 @@
       "n_short": 9,
       "holdings": [],
       "last_day_chg": 0.0,
-      "asof": "2026-12-18"
+      "asof": "2026-12-21"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2996350,
-      "ret": -0.12,
+      "total": 2997650,
+      "ret": -0.08,
       "fees": 583,
       "tax": 0,
-      "net": 2995767,
-      "net_ret": -0.14,
-      "cash_ratio": 0.952,
+      "net": 2997067,
+      "net_ret": -0.1,
+      "cash_ratio": 0.951,
       "n_orders": 9,
       "n_bought": 2,
       "n_short": 7,
@@ -39,19 +39,19 @@
           "shares": 100
         }
       ],
-      "last_day_chg": 0.06,
-      "asof": "2026-12-18"
+      "last_day_chg": 0.04,
+      "asof": "2026-12-21"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4988850,
-      "ret": -0.22,
+      "total": 4991450,
+      "ret": -0.17,
       "fees": 1221,
       "tax": 0,
-      "net": 4987629,
-      "net_ret": -0.25,
-      "cash_ratio": 0.942,
+      "net": 4990229,
+      "net_ret": -0.2,
+      "cash_ratio": 0.941,
       "n_orders": 9,
       "n_bought": 3,
       "n_short": 6,
@@ -62,18 +62,18 @@
           "shares": 200
         }
       ],
-      "last_day_chg": 0.07,
-      "asof": "2026-12-18"
+      "last_day_chg": 0.05,
+      "asof": "2026-12-21"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9915950,
-      "ret": -0.84,
+      "total": 9921150,
+      "ret": -0.79,
       "fees": 3509,
       "tax": 0,
-      "net": 9912441,
-      "net_ret": -0.88,
+      "net": 9917641,
+      "net_ret": -0.82,
       "cash_ratio": 0.941,
       "n_orders": 9,
       "n_bought": 6,
@@ -85,11 +85,11 @@
           "shares": 400
         }
       ],
-      "last_day_chg": 0.07,
-      "asof": "2026-12-18"
+      "last_day_chg": 0.05,
+      "asof": "2026-12-21"
     }
   ],
-  "main_ret": -3.03,
-  "bench_ret": 4.35,
-  "main_asof": "2026-12-18"
+  "main_ret": -2.99,
+  "bench_ret": 6.0,
+  "main_asof": "2026-12-21"
 }
