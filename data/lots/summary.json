@@ -1,95 +1,116 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "lot": 100,
   "scenarios": [
     {
       "name": "100万円",
       "start": 1000000,
-      "total": 1000000,
-      "ret": 0.0,
-      "fees": 0,
+      "total": 998750,
+      "ret": -0.12,
+      "fees": 198,
       "tax": 0,
-      "net": 1000000,
-      "net_ret": 0.0,
-      "cash_ratio": 1.0,
-      "n_orders": 9,
-      "n_bought": 0,
+      "net": 998552,
+      "net_ret": -0.14,
+      "cash_ratio": 0.879,
+      "n_orders": 10,
+      "n_bought": 1,
       "n_short": 9,
-      "holdings": [],
-      "last_day_chg": 0.0,
-      "asof": "2026-12-21"
+      "holdings": [
+        {
+          "code": "5020",
+          "name": "ＥＮＥＯＳホールディングス",
+          "shares": 100
+        }
+      ],
+      "last_day_chg": -0.12,
+      "asof": "2026-12-22"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2997650,
-      "ret": -0.08,
-      "fees": 583,
+      "total": 2992500,
+      "ret": -0.25,
+      "fees": 957,
       "tax": 0,
-      "net": 2997067,
-      "net_ret": -0.1,
-      "cash_ratio": 0.951,
-      "n_orders": 9,
-      "n_bought": 2,
+      "net": 2991543,
+      "net_ret": -0.28,
+      "cash_ratio": 0.79,
+      "n_orders": 10,
+      "n_bought": 3,
       "n_short": 7,
       "holdings": [
         {
           "code": "3402",
           "name": "東レ",
           "shares": 100
+        },
+        {
+          "code": "5020",
+          "name": "ＥＮＥＯＳホールディングス",
+          "shares": 400
         }
       ],
-      "last_day_chg": 0.04,
-      "asof": "2026-12-21"
+      "last_day_chg": -0.17,
+      "asof": "2026-12-22"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4991450,
-      "ret": -0.17,
-      "fees": 1221,
+      "total": 4981150,
+      "ret": -0.38,
+      "fees": 1903,
       "tax": 0,
-      "net": 4990229,
-      "net_ret": -0.2,
-      "cash_ratio": 0.941,
-      "n_orders": 9,
-      "n_bought": 3,
+      "net": 4979247,
+      "net_ret": -0.42,
+      "cash_ratio": 0.748,
+      "n_orders": 10,
+      "n_bought": 4,
       "n_short": 6,
       "holdings": [
         {
           "code": "3402",
           "name": "東レ",
           "shares": 200
+        },
+        {
+          "code": "5020",
+          "name": "ＥＮＥＯＳホールディングス",
+          "shares": 800
         }
       ],
-      "last_day_chg": 0.05,
-      "asof": "2026-12-21"
+      "last_day_chg": -0.21,
+      "asof": "2026-12-22"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9921150,
-      "ret": -0.79,
-      "fees": 3509,
+      "total": 9900550,
+      "ret": -0.99,
+      "fees": 4455,
       "tax": 0,
-      "net": 9917641,
-      "net_ret": -0.82,
-      "cash_ratio": 0.941,
-      "n_orders": 9,
-      "n_bought": 6,
+      "net": 9896095,
+      "net_ret": -1.04,
+      "cash_ratio": 0.746,
+      "n_orders": 10,
+      "n_bought": 7,
       "n_short": 3,
       "holdings": [
         {
           "code": "3402",
           "name": "東レ",
           "shares": 400
+        },
+        {
+          "code": "5020",
+          "name": "ＥＮＥＯＳホールディングス",
+          "shares": 1600
         }
       ],
-      "last_day_chg": 0.05,
-      "asof": "2026-12-21"
+      "last_day_chg": -0.21,
+      "asof": "2026-12-22"
     }
   ],
-  "main_ret": -2.99,
-  "bench_ret": 6.0,
-  "main_asof": "2026-12-21"
+  "main_ret": -3.12,
+  "bench_ret": 5.27,
+  "main_asof": "2026-12-22"
 }

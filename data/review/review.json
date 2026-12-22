@@ -1,16 +1,16 @@
 {
- "today": "2026-12-22",
- "asof": "2026-12-21",
+ "today": "2026-12-23",
+ "asof": "2026-12-22",
  "portfolio": {
-  "asof": "2026-12-21",
-  "days": 30,
-  "mine": -2.99,
-  "bench": 6.0,
-  "diff": -8.99,
-  "cash_part": -8.25,
-  "selection_part": -1.19,
+  "asof": "2026-12-22",
+  "days": 31,
+  "mine": -3.12,
+  "bench": 5.27,
+  "diff": -8.38,
+  "cash_part": -7.6,
+  "selection_part": -1.29,
   "avg_cash_ratio": 79,
-  "days_cash_over": 23
+  "days_cash_over": 24
  },
  "overall": {
   "n": 9,
@@ -19,8 +19,8 @@
   "avg_ret": -5.42,
   "avg_x": -2.95
  },
- "n_buys": 9,
- "n_pending": 0,
+ "n_buys": 10,
+ "n_pending": 1,
  "buys": [
   {
    "date": "2026-11-09",
@@ -47,10 +47,10 @@
    "vol_ratio": 1.52,
    "cross": null,
    "gap_open": 1.13,
-   "days": 30,
-   "latest": 4.38,
-   "asof": "2026-12-21",
-   "latest_x": -1.62,
+   "days": 31,
+   "latest": 6.26,
+   "asof": "2026-12-22",
+   "latest_x": 0.99,
    "sell_date": "2026-12-10",
    "r1": 3.11,
    "x1": 1.7,
@@ -94,10 +94,10 @@
    "vol_ratio": 1.14,
    "cross": null,
    "gap_open": 0.81,
-   "days": 30,
-   "latest": 3.28,
-   "asof": "2026-12-21",
-   "latest_x": -2.72,
+   "days": 31,
+   "latest": 4.61,
+   "asof": "2026-12-22",
+   "latest_x": -0.66,
    "sell_date": "2026-12-15",
    "r1": 2.76,
    "x1": 1.35,
@@ -143,10 +143,10 @@
    "vol_ratio": 1.15,
    "cross": null,
    "gap_open": 4.71,
-   "days": 29,
-   "latest": 1.88,
-   "asof": "2026-12-21",
-   "latest_x": -1.6,
+   "days": 30,
+   "latest": 4.99,
+   "asof": "2026-12-22",
+   "latest_x": 2.23,
    "sell_date": "2026-11-17",
    "r1": -2.83,
    "x1": -4.66,
@@ -189,10 +189,10 @@
    "vol_ratio": 3.51,
    "cross": "GC",
    "gap_open": 1.61,
-   "days": 29,
-   "latest": 9.44,
-   "asof": "2026-12-21",
-   "latest_x": 5.96,
+   "days": 30,
+   "latest": 12.35,
+   "asof": "2026-12-22",
+   "latest_x": 9.59,
    "sell_date": "2026-11-24",
    "r1": 0.7,
    "x1": -1.13,
@@ -238,10 +238,10 @@
    "vol_ratio": 3.05,
    "cross": "GC",
    "gap_open": 2.27,
-   "days": 28,
-   "latest": 8.44,
-   "asof": "2026-12-21",
-   "latest_x": 6.93,
+   "days": 29,
+   "latest": 8.33,
+   "asof": "2026-12-22",
+   "latest_x": 7.52,
    "sell_date": null,
    "r1": 3.07,
    "x1": 1.87,
@@ -281,10 +281,10 @@
    "vol_ratio": 2.93,
    "cross": null,
    "gap_open": 1.13,
-   "days": 27,
-   "latest": 1.74,
-   "asof": "2026-12-21",
-   "latest_x": 1.8,
+   "days": 28,
+   "latest": 5.68,
+   "asof": "2026-12-22",
+   "latest_x": 6.43,
    "sell_date": "2026-11-19",
    "r1": 2.4,
    "x1": 3.47,
@@ -328,10 +328,10 @@
    "vol_ratio": 0.72,
    "cross": null,
    "gap_open": 4.74,
-   "days": 26,
-   "latest": -8.19,
-   "asof": "2026-12-21",
-   "latest_x": -8.54,
+   "days": 27,
+   "latest": -8.45,
+   "asof": "2026-12-22",
+   "latest_x": -8.11,
    "sell_date": "2026-11-26",
    "r1": 0.96,
    "x1": 1.09,
@@ -377,10 +377,10 @@
    "vol_ratio": 4.2,
    "cross": null,
    "gap_open": -1.74,
-   "days": 26,
-   "latest": -9.36,
-   "asof": "2026-12-21",
-   "latest_x": -9.71,
+   "days": 27,
+   "latest": -9.09,
+   "asof": "2026-12-22",
+   "latest_x": -8.75,
    "sell_date": "2026-11-20",
    "r1": -0.9,
    "x1": -0.77,
@@ -425,10 +425,10 @@
    "vol_ratio": 0.72,
    "cross": "GC",
    "gap_open": 4.36,
-   "days": 25,
-   "latest": -9.49,
-   "asof": "2026-12-21",
-   "latest_x": -9.64,
+   "days": 26,
+   "latest": -9.73,
+   "asof": "2026-12-22",
+   "latest_x": -9.18,
    "sell_date": "2026-11-20",
    "r1": -1.52,
    "x1": 1.23,
@@ -447,6 +447,52 @@
    "x": -6.67,
    "basis": "売却",
    "verdict": "失敗"
+  },
+  {
+   "date": "2026-12-22",
+   "code": "5020",
+   "name": "ＥＮＥＯＳホールディングス",
+   "price": 1218.0,
+   "shares": 100,
+   "amount": 121800,
+   "confidence": "高",
+   "reason": "12/18に上限1,500億円（発行済み株式の5.27%）の自社株買いと全株消却を発表し、市場での買い付けは今日12/22から始まる（株探12/18・財経新聞12/21）。11/11には通期営業利益を9,100億円へ上方修正し年配当を38円に増額済み（上期で進捗78%）。値動きは12/16の5日/25日デッドクロス・25日線-6.7%から3日続伸で25日線の上（+0.70%）に戻した押し目からの反発で、RSI42と過熱はなく、発表日の上げは+2.22%と小さく織り込みは途中（ルール11）。PER4.5倍・PBR0.82倍・ROE19.6%、WTIも+0.69%と原油の逆風はない（ルール10）。21日も+2.6%上げたため、寄りが+3%以上なら見送る。",
+   "tags": [
+    "上方修正",
+    "自社株買い",
+    "割安",
+    "押し目・反発"
+   ],
+   "sector": "石油",
+   "type": "②景気敏感型",
+   "mood": "中立",
+   "imminent": false,
+   "rsi14": 41.8,
+   "ma25_dev": 0.7,
+   "chg1d": 2.6,
+   "chg5d": 3.61,
+   "vol_ratio": 0.74,
+   "cross": null,
+   "gap_open": 1.08,
+   "days": 1,
+   "latest": -1.03,
+   "asof": "2026-12-22",
+   "latest_x": -0.34,
+   "sell_date": null,
+   "r1": -1.03,
+   "x1": -0.34,
+   "r3": null,
+   "x3": null,
+   "r5": null,
+   "x5": null,
+   "r10": null,
+   "x10": null,
+   "r20": null,
+   "x20": null,
+   "ret": null,
+   "x": null,
+   "basis": "評価中",
+   "verdict": "評価中"
   }
  ],
  "sells": [
@@ -463,7 +509,7 @@
    "realized_yen": -3960,
    "after5": 0.24,
    "after5_x": 1.34,
-   "after_latest": 11.6,
+   "after_latest": 15.01,
    "judge": "売って正解・妥当"
   },
   {
@@ -479,7 +525,7 @@
    "realized_yen": 1770,
    "after5": -2.27,
    "after5_x": -1.17,
-   "after_latest": -3.59,
+   "after_latest": -2.35,
    "judge": "売って正解・妥当"
   },
   {
@@ -495,7 +541,7 @@
    "realized_yen": 0,
    "after5": -0.81,
    "after5_x": 2.57,
-   "after_latest": 8.44,
+   "after_latest": 8.33,
    "judge": "売って正解・妥当"
   },
   {
@@ -511,7 +557,7 @@
    "realized_yen": -7720,
    "after5": -2.57,
    "after5_x": 0.02,
-   "after_latest": 10.59,
+   "after_latest": 14.86,
    "judge": "売って正解・妥当"
   },
   {
@@ -527,7 +573,7 @@
    "realized_yen": -5755,
    "after5": 6.69,
    "after5_x": 6.42,
-   "after_latest": 4.91,
+   "after_latest": 5.22,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -543,7 +589,7 @@
    "realized_yen": -11280,
    "after5": 3.66,
    "after5_x": 3.39,
-   "after_latest": 1.97,
+   "after_latest": 1.7,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -559,7 +605,7 @@
    "realized_yen": -885,
    "after5": 3.96,
    "after5_x": -1.41,
-   "after_latest": 11.44,
+   "after_latest": 14.41,
    "judge": "売って正解・妥当"
   },
   {
@@ -575,7 +621,7 @@
    "realized_yen": -7837,
    "after5": 5.73,
    "after5_x": 0.15,
-   "after_latest": -0.46,
+   "after_latest": -0.74,
    "judge": "早売り（売った後に上昇）"
   },
   {
@@ -591,7 +637,7 @@
    "realized_yen": 1166,
    "after5": 0.21,
    "after5_x": 3.04,
-   "after_latest": 1.83,
+   "after_latest": 3.65,
    "judge": "売って正解・妥当"
   },
   {
@@ -607,7 +653,7 @@
    "realized_yen": 415,
    "after5": 1.58,
    "after5_x": -3.69,
-   "after_latest": 1.58,
+   "after_latest": 2.89,
    "judge": "売って正解・妥当"
   }
  ],
@@ -618,9 +664,9 @@
    "avg_r5": -2.14
   },
   "横ばい": {
-   "n": 65,
+   "n": 66,
    "hit": 45,
-   "avg_r5": -1.02
+   "avg_r5": -0.98
   },
   "下落": {
    "n": 5,
@@ -628,9 +674,9 @@
    "avg_r5": -4.59
   },
   "全体": {
-   "n": 98,
+   "n": 99,
    "hit": 41,
-   "avg_r5": -1.52
+   "avg_r5": -1.49
   }
  },
  "outlook_misses": [
