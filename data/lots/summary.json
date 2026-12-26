@@ -5,15 +5,15 @@
     {
       "name": "100万円",
       "start": 1000000,
-      "total": 1000070,
-      "ret": 0.01,
-      "fees": 506,
+      "total": 999970,
+      "ret": -0.0,
+      "fees": 352,
       "tax": 0,
-      "net": 999564,
+      "net": 999618,
       "net_ret": -0.04,
-      "cash_ratio": 0.788,
+      "cash_ratio": 0.825,
       "n_orders": 12,
-      "n_bought": 3,
+      "n_bought": 2,
       "n_short": 9,
       "holdings": [
         {
@@ -25,28 +25,23 @@
           "code": "4689",
           "name": "ＬＩＮＥヤフー",
           "shares": 100
-        },
-        {
-          "code": "9432",
-          "name": "ＮＴＴ",
-          "shares": 200
         }
       ],
-      "last_day_chg": 0.03,
+      "last_day_chg": 0.02,
       "asof": "2026-12-25"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2996350,
-      "ret": -0.12,
-      "fees": 1529,
+      "total": 2995950,
+      "ret": -0.13,
+      "fees": 1331,
       "tax": 0,
-      "net": 2994821,
-      "net_ret": -0.17,
-      "cash_ratio": 0.651,
+      "net": 2994619,
+      "net_ret": -0.18,
+      "cash_ratio": 0.699,
       "n_orders": 12,
-      "n_bought": 5,
+      "n_bought": 4,
       "n_short": 7,
       "holdings": [
         {
@@ -63,28 +58,23 @@
           "code": "4689",
           "name": "ＬＩＮＥヤフー",
           "shares": 500
-        },
-        {
-          "code": "9432",
-          "name": "ＮＴＴ",
-          "shares": 800
         }
       ],
-      "last_day_chg": 0.05,
+      "last_day_chg": 0.04,
       "asof": "2026-12-25"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4989030,
-      "ret": -0.22,
-      "fees": 2651,
+      "total": 4988380,
+      "ret": -0.23,
+      "fees": 2277,
       "tax": 0,
-      "net": 4986379,
-      "net_ret": -0.27,
-      "cash_ratio": 0.602,
+      "net": 4986103,
+      "net_ret": -0.28,
+      "cash_ratio": 0.65,
       "n_orders": 12,
-      "n_bought": 6,
+      "n_bought": 5,
       "n_short": 6,
       "holdings": [
         {
@@ -101,28 +91,23 @@
           "code": "4689",
           "name": "ＬＩＮＥヤフー",
           "shares": 900
-        },
-        {
-          "code": "9432",
-          "name": "ＮＴＴ",
-          "shares": 1300
         }
       ],
-      "last_day_chg": 0.06,
+      "last_day_chg": 0.04,
       "asof": "2026-12-25"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9916360,
-      "ret": -0.84,
-      "fees": 5511,
+      "total": 9915010,
+      "ret": -0.85,
+      "fees": 5137,
       "tax": 0,
-      "net": 9910849,
-      "net_ret": -0.89,
-      "cash_ratio": 0.598,
+      "net": 9909873,
+      "net_ret": -0.9,
+      "cash_ratio": 0.648,
       "n_orders": 12,
-      "n_bought": 9,
+      "n_bought": 8,
       "n_short": 3,
       "holdings": [
         {
@@ -139,14 +124,9 @@
           "code": "4689",
           "name": "ＬＩＮＥヤフー",
           "shares": 1800
-        },
-        {
-          "code": "9432",
-          "name": "ＮＴＴ",
-          "shares": 2700
         }
       ],
-      "last_day_chg": 0.06,
+      "last_day_chg": 0.05,
       "asof": "2026-12-25"
     }
   ],
