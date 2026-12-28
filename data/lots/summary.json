@@ -1,19 +1,19 @@
 {
-  "asof": "2026-12-25",
+  "asof": "2026-12-28",
   "lot": 100,
   "scenarios": [
     {
       "name": "100万円",
       "start": 1000000,
-      "total": 1000070,
-      "ret": 0.01,
-      "fees": 506,
+      "total": 999229,
+      "ret": -0.08,
+      "fees": 660,
       "tax": 0,
-      "net": 999564,
-      "net_ret": -0.04,
-      "cash_ratio": 0.788,
-      "n_orders": 12,
-      "n_bought": 3,
+      "net": 998569,
+      "net_ret": -0.14,
+      "cash_ratio": 0.717,
+      "n_orders": 13,
+      "n_bought": 4,
       "n_short": 9,
       "holdings": [
         {
@@ -30,23 +30,28 @@
           "code": "9432",
           "name": "ＮＴＴ",
           "shares": 200
+        },
+        {
+          "code": "5401",
+          "name": "日本製鉄",
+          "shares": 100
         }
       ],
-      "last_day_chg": 0.03,
-      "asof": "2026-12-25"
+      "last_day_chg": -0.08,
+      "asof": "2026-12-28"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 2996350,
-      "ret": -0.12,
-      "fees": 1529,
+      "total": 2991439,
+      "ret": -0.29,
+      "fees": 1903,
       "tax": 0,
-      "net": 2994821,
-      "net_ret": -0.17,
-      "cash_ratio": 0.651,
-      "n_orders": 12,
-      "n_bought": 5,
+      "net": 2989536,
+      "net_ret": -0.35,
+      "cash_ratio": 0.556,
+      "n_orders": 13,
+      "n_bought": 6,
       "n_short": 7,
       "holdings": [
         {
@@ -68,23 +73,28 @@
           "code": "9432",
           "name": "ＮＴＴ",
           "shares": 800
+        },
+        {
+          "code": "5401",
+          "name": "日本製鉄",
+          "shares": 400
         }
       ],
-      "last_day_chg": 0.05,
-      "asof": "2026-12-25"
+      "last_day_chg": -0.16,
+      "asof": "2026-12-28"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 4989030,
-      "ret": -0.22,
-      "fees": 2651,
+      "total": 4979939,
+      "ret": -0.4,
+      "fees": 3025,
       "tax": 0,
-      "net": 4986379,
-      "net_ret": -0.27,
-      "cash_ratio": 0.602,
-      "n_orders": 12,
-      "n_bought": 6,
+      "net": 4976914,
+      "net_ret": -0.46,
+      "cash_ratio": 0.517,
+      "n_orders": 13,
+      "n_bought": 7,
       "n_short": 6,
       "holdings": [
         {
@@ -106,23 +116,28 @@
           "code": "9432",
           "name": "ＮＴＴ",
           "shares": 1300
+        },
+        {
+          "code": "5401",
+          "name": "日本製鉄",
+          "shares": 600
         }
       ],
-      "last_day_chg": 0.06,
-      "asof": "2026-12-25"
+      "last_day_chg": -0.18,
+      "asof": "2026-12-28"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9916360,
-      "ret": -0.84,
-      "fees": 5511,
+      "total": 9898289,
+      "ret": -1.02,
+      "fees": 6193,
       "tax": 0,
-      "net": 9910849,
-      "net_ret": -0.89,
-      "cash_ratio": 0.598,
-      "n_orders": 12,
-      "n_bought": 9,
+      "net": 9892096,
+      "net_ret": -1.08,
+      "cash_ratio": 0.505,
+      "n_orders": 13,
+      "n_bought": 10,
       "n_short": 3,
       "holdings": [
         {
@@ -144,13 +159,18 @@
           "code": "9432",
           "name": "ＮＴＴ",
           "shares": 2700
+        },
+        {
+          "code": "5401",
+          "name": "日本製鉄",
+          "shares": 1300
         }
       ],
-      "last_day_chg": 0.06,
-      "asof": "2026-12-25"
+      "last_day_chg": -0.18,
+      "asof": "2026-12-28"
     }
   ],
-  "main_ret": -3.03,
-  "bench_ret": 3.94,
-  "main_asof": "2026-12-25"
+  "main_ret": -3.13,
+  "bench_ret": 3.43,
+  "main_asof": "2026-12-28"
 }
