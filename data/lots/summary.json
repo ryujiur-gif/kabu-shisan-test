@@ -1,17 +1,17 @@
 {
-  "asof": "2026-12-29",
+  "asof": "2026-12-30",
   "lot": 100,
   "scenarios": [
     {
       "name": "100万円",
       "start": 1000000,
-      "total": 1002679,
-      "ret": 0.27,
+      "total": 1006959,
+      "ret": 0.7,
       "fees": 660,
-      "tax": 410,
-      "net": 1001609,
-      "net_ret": 0.16,
-      "cash_ratio": 0.715,
+      "tax": 1279,
+      "net": 1005020,
+      "net_ret": 0.5,
+      "cash_ratio": 0.712,
       "n_orders": 13,
       "n_bought": 4,
       "n_short": 9,
@@ -37,19 +37,19 @@
           "shares": 100
         }
       ],
-      "last_day_chg": 0.35,
-      "asof": "2026-12-29"
+      "last_day_chg": 0.43,
+      "asof": "2026-12-30"
     },
     {
       "name": "300万円",
       "start": 3000000,
-      "total": 3005289,
-      "ret": 0.18,
+      "total": 3022939,
+      "ret": 0.76,
       "fees": 1903,
-      "tax": 687,
-      "net": 3002699,
-      "net_ret": 0.09,
-      "cash_ratio": 0.554,
+      "tax": 4273,
+      "net": 3016763,
+      "net_ret": 0.56,
+      "cash_ratio": 0.55,
       "n_orders": 13,
       "n_bought": 6,
       "n_short": 7,
@@ -80,19 +80,19 @@
           "shares": 400
         }
       ],
-      "last_day_chg": 0.46,
-      "asof": "2026-12-29"
+      "last_day_chg": 0.59,
+      "asof": "2026-12-30"
     },
     {
       "name": "500万円",
       "start": 5000000,
-      "total": 5005929,
-      "ret": 0.12,
+      "total": 5037009,
+      "ret": 0.74,
       "fees": 3025,
-      "tax": 589,
-      "net": 5002315,
-      "net_ret": 0.05,
-      "cash_ratio": 0.514,
+      "tax": 6903,
+      "net": 5027081,
+      "net_ret": 0.54,
+      "cash_ratio": 0.511,
       "n_orders": 13,
       "n_bought": 7,
       "n_short": 6,
@@ -123,19 +123,19 @@
           "shares": 600
         }
       ],
-      "last_day_chg": 0.52,
-      "asof": "2026-12-29"
+      "last_day_chg": 0.62,
+      "asof": "2026-12-30"
     },
     {
       "name": "1,000万円",
       "start": 10000000,
-      "total": 9951179,
-      "ret": -0.49,
+      "total": 10014929,
+      "ret": 0.15,
       "fees": 6193,
-      "tax": 0,
-      "net": 9944986,
-      "net_ret": -0.55,
-      "cash_ratio": 0.502,
+      "tax": 1774,
+      "net": 10006962,
+      "net_ret": 0.07,
+      "cash_ratio": 0.499,
       "n_orders": 13,
       "n_bought": 10,
       "n_short": 3,
@@ -166,11 +166,11 @@
           "shares": 1300
         }
       ],
-      "last_day_chg": 0.53,
-      "asof": "2026-12-29"
+      "last_day_chg": 0.64,
+      "asof": "2026-12-30"
     }
   ],
-  "main_ret": -2.78,
-  "bench_ret": 4.82,
-  "main_asof": "2026-12-29"
+  "main_ret": -2.35,
+  "bench_ret": 5.35,
+  "main_asof": "2026-12-30"
 }
